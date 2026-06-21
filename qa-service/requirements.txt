@@ -1,0 +1,7 @@
+fastapi==0.118.0
+uvicorn[standard]==0.34.0
+pydantic==2.11.7
+pydantic-settings==2.7.1
+prometheus-client==0.21.1
+haystack-ai==2.30.2
+qdrant-haystack==10.3.0
